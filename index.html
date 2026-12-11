@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#173e32">
+  <meta name="description" content="Four players. One scouting report. Two signings. A tiny offline football recruitment game.">
+  <title>Scout’s Dilemma</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="styles.css">
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <header><span class="brand"><span class="crest" aria-hidden="true">S</span> SCOUT’S DILEMMA</span><span class="edition">OFFLINE EDITION · WINDOW 01</span></header>
+  <main>
+    <section class="intro"><p class="eyebrow">THE SUMMER TRANSFER WINDOW</p><h1>Small budget.<br>Big decisions.</h1><p class="lede">Four fictional players. One scouting report. Two signings.</p><p class="brief">Sign a <strong>centre-back (CB)</strong> and a <strong>striker (ST)</strong> for <strong>£10m or less</strong>.<br>Scout one player to reveal their best position, then build your squad.</p></section>
+    <section class="stats" aria-label="Your resources"><div><span>BUDGET REMAINING</span><strong id="budget">£10m</strong></div><div><span>SCOUTING REPORTS</span><strong id="reports">1 left</strong></div><div><span>SIGNINGS</span><strong id="signings">0 / 2</strong></div></section>
+    <div class="layout">
+      <section aria-labelledby="shortlist-heading"><div class="section-heading"><h2 id="shortlist-heading">The shortlist</h2><span>04 CANDIDATES</span></div><p class="help">Use your report before signing. An unscouted player can fill their advertised position; scouting can unlock a better fit.</p><div id="players" class="players"></div></section>
+      <aside class="squad-panel" aria-labelledby="squad-heading"><p class="eyebrow">YOUR TEAMSHEET</p><h2 id="squad-heading">The final two</h2><div class="pitch" aria-hidden="true"><span id="pitch-st">ST</span><span id="pitch-cb">CB</span></div><div id="squad"></div><button id="submit" class="primary" disabled>Submit squad →</button><button id="restart" class="restart">↻ Restart</button><p class="fine">One player per position. Remove a signing to get the full fee back.</p></aside>
+    </div>
+    <section id="result" class="result" tabindex="-1" aria-labelledby="result-heading" hidden></section>
+    <p id="message" class="message" role="status" aria-live="polite">Start by choosing one player to scout.</p>
+    <footer><span>SCOUT’S DILEMMA</span><span>No network. Just football.</span></footer>
+  </main>
+</body>
+</html>
